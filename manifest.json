@@ -1,0 +1,15 @@
+{
+  "name": "LukeGPT",
+  "short_name": "LukeGPT",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0e1117",
+  "theme_color": "#0e1117",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
